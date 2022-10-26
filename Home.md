@@ -1,15 +1,17 @@
-# setting of severity 
+ # Code Severity Control  
+  
+There are two methods listed here and the order of precedence from low to high   
+we have a set of report severity override which changes all reports of a given current severity to be new severity, 
+We can also change a severity, by a combination of current severity and report ID using set report severity ID, override to change those reports to a new severity.  
+Now these method calls are not hierarchically only affect a single component to which they are compiled  
+Also these methods can be called using a hierarchical path name so again call these inside of a test class,  
+it gives you the ability to turn them on and off by switching between tests  
 
- To modify simulators default action,UVM allows to bind a Reporting Severity with a particular valid Simulator Action.  
- Usually it’s done inside the `start_of_simulation()` phase.
+In order of percedence(low to high)  
 
-Actions can be assigned using` set_report_*_action()` functions.  
- These can be done for one or all in the priority order from lowest to highest.
+* change a severity  
+`set_report_severity_override(current_severity,new_severity)  `  
 
- *set_report_severity_action(Severity, Action);  [Lowest Priority]  
-
- *set_report_id_action(ID, Action);
-
- *set_report_severity_id_action(Severity, ID, Action);  [Highest Priority] 
-
+* change by severity ID pair  
+`set_report_severity_id_override(current_severity, id, new_severity)`  
 
