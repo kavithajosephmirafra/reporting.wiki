@@ -48,7 +48,11 @@ Example:
     dri.set_report_severity_id_override(UVM_FATAL,"FATAL",UVM_ERROR);
     run_test();
     end
-    endmodule
+    endmodule  
+
+output:  
+![image](https://user-images.githubusercontent.com/113428061/198188652-31c67f4a-5f61-44c9-a976-5dc4f8ff47ce.png)
+
 
 
   
