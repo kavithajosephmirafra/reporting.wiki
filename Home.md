@@ -65,5 +65,11 @@ explanation:
 
 
 output:  
-![image](https://user-images.githubusercontent.com/113428061/198210274-94133581-8616-44fd-ab2f-704479c65002.png)
+![image](https://user-images.githubusercontent.com/113428061/198210274-94133581-8616-44fd-ab2f-704479c65002.png)  
+
+output explanation:  
+
+* The code starts with a UVM_INFO severity.sv(14) at 0: reporter [TEST] warning occured.
+* This is followed by a UVM_WARNING severity.sv(14) at 0: dri [TEST] warning occured, which is followed by a UVM_ERROR severity.sv(20) at 0: dri 
+  [FATAL] A fatal error has occurred
 
